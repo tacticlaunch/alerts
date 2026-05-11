@@ -1,0 +1,70 @@
+{
+  "name": "@tacticlaunch/alerts",
+  "version": "0.2.0",
+  "description": "Typed operational alerts for TacticLaunch apps — Telegram today, pluggable transports and templates for lifecycle and digest-style messages.",
+  "keywords": [
+    "tacticlaunch",
+    "alerts",
+    "notifications",
+    "telegram",
+    "bot",
+    "ops",
+    "monitoring"
+  ],
+  "license": "MIT",
+  "author": "TacticLaunch",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TacticLaunch/alerts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TacticLaunch/alerts/issues"
+  },
+  "homepage": "https://github.com/TacticLaunch/alerts#readme",
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "node ./node_modules/eslint/bin/eslint.js src tests",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.16.0",
+    "@types/node": "^22.10.0",
+    "eslint": "^9.16.0",
+    "typescript-eslint": "^8.18.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
