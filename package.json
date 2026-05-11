@@ -15,12 +15,12 @@
   "author": "TacticLaunch",
   "repository": {
     "type": "git",
-    "url": "https://github.com/TacticLaunch/alerts.git"
+    "url": "https://github.com/tacticlaunch/alerts.git"
   },
   "bugs": {
-    "url": "https://github.com/TacticLaunch/alerts/issues"
+    "url": "https://github.com/tacticlaunch/alerts/issues"
   },
-  "homepage": "https://github.com/TacticLaunch/alerts#readme",
+  "homepage": "https://github.com/tacticlaunch/alerts#readme",
   "type": "module",
   "sideEffects": false,
   "engines": {
