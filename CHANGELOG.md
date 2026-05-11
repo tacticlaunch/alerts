@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `docs/INTEGRATION_PROMPT.md` — copy-paste prompt for AI assistants integrating the package; linked from README.
+
 ## [0.2.0] — 2026-05-11
 
 ### Removed

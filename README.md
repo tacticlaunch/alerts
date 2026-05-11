@@ -23,6 +23,10 @@ You still can — this package is a thin convenience layer: one place for **time
 npm install @tacticlaunch/alerts
 ```
 
+### Agent / LLM integration prompt
+
+For coding assistants: a **copy-paste prompt** that describes the package surface and how to wire it into a host app lives in **[docs/INTEGRATION_PROMPT.md](./docs/INTEGRATION_PROMPT.md)** (also shipped on npm under `node_modules/@tacticlaunch/alerts/docs/`).
+
 **Scheduled digests:** this package does not run timers or cron. Wire `client.send('digest.daily', …)` (or other events) from your job runner, queue, or platform scheduler.
 
 ## Security
